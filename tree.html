@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Family Tree</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Family Tree</div>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="login.html">Login/Sign Up</a></li>
+        <li><a href="tree.html">My Tree</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="tree">
+      <h2>My Family Tree</h2>
+      <form id="add-member-form">
+        <label for="full-name">Full Name:</label>
+        <input type="text" id="full-name" required>
+        <label for="birth-date">Birth Date:</label>
+        <input type="date" id="birth-date" required>
+        <label for="birth-place">Place of Birth:</label>
+        <input type="text" id="birth-place" required>
+        <label for="current-city">Current City:</label>
+        <input type="text" id="current-city" required>
+        <label for="relationship">Relationship:</label>
+        <input type="text" id="relationship" required>
+        <label for="father-village">Father's Native Village:</label>
+        <input type="text" id="father-village" required>
+        <label for="mother-village">Mother's Native Village:</label>
+        <input type="text" id="mother-village" required>
+        <label for="profile-pic">Profile Picture:</label>
+        <input type="file" id="profile-pic" accept="image/*">
+        <label for="parent-id">Link to Parent (ID, optional):</label>
+        <input type="text" id="parent-id">
+        <button type="submit" class="btn">Add Member</button>
+      </form>
+      <div id="tree-display"></div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Family Tree. All rights reserved.</p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+</body>
+</html>
